@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>GreyFalcon Design — Logo, Grafik & Video Intro Stüdyosu</title>
+  <meta name="description" content="GreyFalcon Design: Logo, grafik tasarım, video intro ve yapay zeka destekli tasarım stüdyosu." />
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="theme-color" content="#0e1015" />
+</head>
+<body>
+  <!-- Duyuru Çubuğu -->
+  <div id="announcement-bar" class="announcement-bar">
+    <span id="announcement-text">Yeni: Yapay zeka destekli krom logo & video intro oluşturucu yayında!</span>
+    <button id="close-announcement" aria-label="Duyuruyu kapat">&times;</button>
+  </div>
+
+  <!-- Üst Menü -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-tab="home">
+        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="chromeGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#f8fafc"/>
+              <stop offset="50%" stop-color="#94a3b8"/>
+              <stop offset="100%" stop-color="#e2e8f0"/>
+            </linearGradient>
+          </defs>
+          <polygon points="32,4 58,18 52,48 32,60 12,48 6,18" stroke="url(#chromeGrad)" stroke-width="2.5" fill="#12141a"/>
+          <polygon points="32,14 48,26 42,42 32,36 22,42 16,26" stroke="url(#chromeGrad)" stroke-width="2" fill="none"/>
+          <line x1="32" y1="14" x2="32" y2="36" stroke="url(#chromeGrad)" stroke-width="2"/>
+          <circle cx="32" cy="24" r="3" fill="#e2e8f0"/>
+        </svg>
+        <span id="nav-brand-name">GreyFalcon Design</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <button class="nav-btn active" data-tab="home">Anasayfa</button>
+        <button class="nav-btn" data-tab="logo">Logo Stüdyosu</button>
+        <button class="nav-btn" data-tab="intro">Video Intro</button>
+        <button class="nav-btn" data-tab="ai">AI Asistan</button>
+        <button class="nav-btn nav-admin" data-tab="admin">Kontrol Paneli</button>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü aç">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 1. ANASAYFA -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero">
+        <div class="hero-badge" id="hero-badge">KROM & ANTRASİT TASARIM STÜDYOSU</div>
+        <h1 class="hero-title" id="hero-title">Markanız İçin Keskin Hatlı Logo, Grafik ve Video İntrolar</h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          Kodlarla uğraşmadan tarayıcı üzerinden profesyonel logolar tasarlayın, animasyonlu video introları WebM formatında indirin ve yapay zeka asistanıyla fikirlerinizi hızla hayata geçirin.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-tab="logo">Logo Stüdyosunu Aç</button>
+          <button class="btn btn-secondary" data-tab="intro">Video Intro Oluştur</button>
+          <button class="btn btn-outline" data-tab="admin">Siteyi Düzenle (CMS)</button>
+        </div>
+      </div>
+
+      <div class="grid-3 features-grid">
+        <div class="card feature-card">
+          <div class="card-icon">◈</div>
+          <h3>Logo & Grafik Stüdyosu</h3>
+          <p>Keskin geometrik amblemler, krom metalik gradyanlar ve özel tipografi ile tek tıkla yüksek çözünürlüklü PNG logo üretin.</p>
+          <button class="text-link" data-tab="logo">Hemen Başla →</button>
+        </div>
+        <div class="card feature-card">
+          <div class="card-icon">▶</div>
+          <h3>Video Intro Oluşturucu</h3>
+          <p>Canlı animasyonlu açılış jeneriklerini özelleştirin ve MediaRecorder desteğiyle doğrudan <strong>.webm</strong> video olarak indirin.</p>
+          <button class="text-link" data-tab="intro">İntro Hazırla →</button>
+        </div>
+        <div class="card feature-card">
+          <div class="card-icon">✦</div>
+          <h3>AI Tasarım Asistanı</h3>
+          <p>Kendi ücretsiz Gemini API anahtarınızı bağlayarak slogan, renk paleti ve logo konsepti önerileri alın; tek tıkla stüdyoya aktarın.</p>
+          <button class="text-link" data-tab="ai">Asistanı Aç →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LOGO & GRAFİK STÜDYOSU -->
+    <section id="tab-logo" class="tab-panel">
+      <div class="section-header">
+        <h2>Logo & Grafik Stüdyosu</h2>
+        <p>Aşağıdaki ayarlardan logonuzu düzenleyin ve şeffaf PNG olarak indirin.</p>
+      </div>
+      <div class="studio-layout">
+        <div class="card controls-panel">
+          <div class="form-group">
+            <label for="logo-text">Marka / Logo Metni</label>
+            <input type="text" id="logo-text" value="GREYFALCON" />
+          </div>
+          <div class="form-group">
+            <label for="logo-subtext">Alt Yazı / Slogan</label>
+            <input type="text" id="logo-subtext" value="DESIGN STUDIO" />
+          </div>
+          <div class="form-group">
+            <label for="logo-shape">Amblem Şekli</label>
+            <select id="logo-shape">
+              <option value="falcon">Keskin Kalkan & Şahin</option>
+              <option value="eye">Geometrik Krom Göz</option>
+              <option value="hex">Altıgen Monogram</option>
+              <option value="none">Sadece Yazı</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="logo-color1">Krom Ana Renk</label>
+              <input type="color" id="logo-color1" value="#e2e8f0" />
+            </div>
+            <div class="form-group">
+              <label for="logo-color2">Krom İkincil Renk</label>
+              <input type="color" id="logo-color2" value="#64748b" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="logo-font-size">Yazı Boyutu: <span id="logo-font-size-val">54</span>px</label>
+            <input type="range" id="logo-font-size" min="28" max="86" value="54" />
+          </div>
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="logo-transparent" />
+            <label for="logo-transparent">Şeffaf Arka Plan (PNG)</label>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-primary" id="btn-download-logo">PNG Olarak İndir</button>
+          </div>
+        </div>
+
+        <div class="card preview-panel">
+          <div class="canvas-wrapper">
+            <canvas id="logo-canvas" width="700" height="420"></canvas>
+          </div>
+          <p class="preview-hint">İpucu: Şeffaf arka planı seçerek logonuzu doğrudan video, web sitesi veya baskıda kullanabilirsiniz.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VIDEO INTRO OLUŞTURUCU -->
+    <section id="tab-intro" class="tab-panel">
+      <div class="section-header">
+        <h2>Video Intro Oluşturucu</h2>
+        <p>YouTube, Reels veya sunumlarınız için krom animasyonlu intro hazırlayın ve WebM olarak indirin.</p>
+      </div>
+      <div class="studio-layout">
+        <div class="card controls-panel">
+          <div class="form-group">
+            <label for="intro-title">Ana Başlık</label>
+            <input type="text" id="intro-title" value="GREYFALCON" />
+          </div>
+          <div class="form-group">
+            <label for="intro-subtitle">Alt Başlık</label>
+            <input type="text" id="intro-subtitle" value="DESIGN STUDIO" />
+          </div>
+          <div class="form-group">
+            <label for="intro-style">Animasyon Stili</label>
+            <select id="intro-style">
+              <option value="chrome-reveal">Krom Işık Geçişi</option>
+              <option value="sharp-zoom">Keskin Yakınlaşma</option>
+              <option value="grid-rise">Antrasit Izgara Yükselişi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="intro-duration">Süre: <span id="intro-duration-val">4</span> saniye</label>
+            <input type="range" id="intro-duration" min="2" max="8" value="4" />
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-secondary" id="btn-play-intro">Önizlemeyi Oynat</button>
+            <button class="btn btn-primary" id="btn-export-intro">Videoyu İndir (.webm)</button>
+          </div>
+          <p id="intro-status" class="status-text"></p>
+        </div>
+
+        <div class="card preview-panel">
+          <div class="canvas-wrapper">
+            <canvas id="intro-canvas" width="800" height="450"></canvas>
+          </div>
+          <p class="preview-hint">Çözünürlük: 800×450 (16:9). İndirme sırasında animasyon baştan oynatılarak kaydedilir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. AI TASARIM ASİSTANI -->
+    <section id="tab-ai" class="tab-panel">
+      <div class="section-header">
+        <h2>AI Tasarım Asistanı</h2>
+        <p>Kontrol Paneli üzerinden ücretsiz Gemini API anahtarınızı ekleyin veya dahili yerel asistanla slogan/konsept üretin.</p>
+      </div>
+      <div class="card ai-card">
+        <div id="ai-chat-box" class="ai-chat-box">
+          <div class="ai-msg bot">
+            <strong>GreyFalcon AI:</strong> Merhaba! Markanız için slogan, logo metni, renk paleti veya intro başlığı önerebilirim. Nasıl yardımcı olayım?
+          </div>
+        </div>
+        <div class="ai-input-row">
+          <input type="text" id="ai-user-input" placeholder="Örn: Oyun kanalım için keskin bir slogan ve intro metni öner..." />
+          <button class="btn btn-primary" id="btn-ai-send">Gönder</button>
+        </div>
+        <div class="ai-quick-actions">
+          <button class="btn btn-outline btn-sm" data-prompt="Krom ve antrasit temalı bir tasarım stüdyosu için 3 kısa slogan öner.">Slogan Öner</button>
+          <button class="btn btn-outline btn-sm" data-prompt="Teknoloji markası için logo alt yazısı ve renk kodu öner.">Renk & Konsept</button>
+          <button class="btn btn-outline btn-sm" id="btn-apply-to-logo">Son Başlığı Logoya Aktar</button>
+        </div>
+        <p id="ai-mode-info" class="status-text"></p>
+      </div>
+    </section>
+
+    <!-- 5. KONTROL PANELİ (CMS) -->
+    <section id="tab-admin" class="tab-panel">
+      <div class="section-header">
+        <h2>Kodsuz Kontrol Paneli (CMS)</h2>
+        <p>Buradaki değişiklikler tarayıcı belleğine (localStorage) kaydedilir ve tüm siteye anında uygulanır.</p>
+      </div>
+      <div class="studio-layout">
+        <div class="card controls-panel">
+          <h3>Site & Marka Ayarları</h3>
+          <div class="form-group">
+            <label for="cms-brand">Marka Adı</label>
+            <input type="text" id="cms-brand" />
+          </div>
+          <div class="form-group">
+            <label for="cms-badge">Üst Etiket</label>
+            <input type="text" id="cms-badge" />
+          </div>
+          <div class="form-group">
+            <label for="cms-title">Anasayfa Ana Başlık</label>
+            <input type="text" id="cms-title" />
+          </div>
+          <div class="form-group">
+            <label for="cms-subtitle">Anasayfa Açıklama</label>
+            <textarea id="cms-subtitle" rows="3"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="cms-announcement">Duyuru Çubuğu Metni</label>
+            <input type="text" id="cms-announcement" />
+          </div>
+        </div>
+
+        <div class="card controls-panel">
+          <h3>Bağlantılar & Yapay Zeka API</h3>
+          <div class="form-group">
+            <label for="cms-email">İletişim E-postası</label>
+            <input type="email" id="cms-email" placeholder="iletisim@alanadiniz.com" />
+          </div>
+          <div class="form-group">
+            <label for="cms-instagram">Instagram Bağlantısı</label>
+            <input type="url" id="cms-instagram" placeholder="https://instagram.com/kullanici" />
+          </div>
+          <div class="form-group">
+            <label for="cms-youtube">YouTube Bağlantısı</label>
+            <input type="url" id="cms-youtube" placeholder="https://youtube.com/@kanal" />
+          </div>
+          <div class="form-group">
+            <label for="cms-api-key">Ücretsiz Gemini API Anahtarı (İsteğe Bağlı)</label>
+            <input type="password" id="cms-api-key" placeholder="AIzaSy..." />
+            <small class="help-text">Anahtarınız sadece tarayıcınızda saklanır. Google AI Studio'dan ücretsiz alabilirsiniz.</small>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn btn-primary" id="btn-cms-save">Ayarları Kaydet & Uygula</button>
+            <button class="btn btn-secondary" id="btn-cms-export">Ayarları İndir (JSON)</button>
+            <button class="btn btn-outline" id="btn-cms-reset">Varsayılana Sıfırla</button>
+          </div>
+          <p id="cms-status" class="status-text"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year"></span> <strong id="footer-brand">GreyFalcon Design</strong> — Tüm hakları saklıdır.</p>
+      <div class="footer-links">
+        <a id="footer-email-link" href="mailto:iletisim@greyfalcondesign.com">E-posta</a>
+        <a id="footer-ig-link" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a id="footer-yt-link" href="#" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

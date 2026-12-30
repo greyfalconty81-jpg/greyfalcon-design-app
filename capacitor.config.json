@@ -1,0 +1,12 @@
+{
+  "appId": "com.greyfalcondesign.app",
+  "appName": "GreyFalcon Design",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0e1015"
+  }
+}
